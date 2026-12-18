@@ -1,0 +1,16 @@
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+work/
+data/raw/*.tsv
+data/raw/*.csv
+data/raw/*/
+data/processed/
+*.parquet
+.env
+.streamlit/secrets.toml
+*.log
+.DS_Store
+Thumbs.db

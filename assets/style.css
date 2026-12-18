@@ -1,0 +1,31 @@
+[data-testid="stSidebar"] {background:var(--nav); min-width:255px;max-width:290px}
+[data-testid="stSidebar"] [data-testid="stMarkdownContainer"] p,
+[data-testid="stSidebar"] label, [data-testid="stSidebar"] h2,
+[data-testid="stSidebar"] [data-testid="stIconMaterial"] {color:#f2f6ff}
+[data-testid="stSidebar"] [role="radiogroup"] {gap:5px}
+[data-testid="stSidebar"] [role="radiogroup"] label {padding:9px 6px;border-radius:9px;width:100%;margin:0}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) {background:#ffffff20;box-shadow:inset 3px 0 var(--shine)}
+[data-testid="stSidebar"] [role="radiogroup"] label:hover {background:#ffffff15}
+[data-testid="stSidebar"] [role="radiogroup"] label>div:first-child {display:none}
+[data-testid="stSidebar"] [role="radiogroup"] label:focus-within {outline:1px solid var(--shine)}
+[data-testid="stSidebar"] [role="radiogroup"] label:has(input:checked) p {color:var(--shine);font-weight:600}
+[data-testid="stSidebar"] [role="radiogroup"] p {font-size:15px;padding-left:8px}
+[data-testid="stSidebar"] [data-baseweb="select"] div {color:#18293f}
+[data-testid="stSidebar"] .brand {font:bold 19px 'Segoe UI',sans-serif;letter-spacing:-.7px;color:white;white-space:nowrap}
+.brand span{color:var(--shine)}
+.block-container{max-width:1200px;padding-top:4.2rem;padding-bottom:3rem}
+[data-testid="stMetric"],[data-testid="stVerticalBlockBorderWrapper"],[data-testid="stPlotlyChart"]{background:white;border-radius:15px}
+[data-testid="stMetric"]{padding:16px 20px;border:1px solid #dfe7ee}
+[data-testid="stMetricValue"]{color:var(--brand);font-size:1.65rem}
+[data-testid="stBaseButton-primary"],[data-testid="stBaseButton-primaryFormSubmit"]{background:var(--brand)!important;border-color:var(--brand)!important;color:white}
+textarea{direction:rtl;text-align:right;font:18px/1.9 Tahoma,Arial!important;background:#f6f8fb!important}
+.eyebrow{letter-spacing:1.8px;color:var(--brand);font-size:11px;font-weight:bold}
+h1{letter-spacing:-1.1px;font-size:2.05rem!important}
+[data-testid="stMain"] [data-testid="stVerticalBlockBorderWrapper"]{border-color:#dee6ee}
+.term{display:inline-block;padding:6px 13px;margin:4px;border-radius:9px;background:#def6ec;color:#12604e;font:16px Tahoma}
+[data-testid="stSidebar"] [data-testid="stCaptionContainer"] p{color:#c8d8ee!important}
+[data-testid="stSidebar"] [role="radiogroup"]{width:100%}
+[data-testid="stProgress"] [role="progressbar"]>div>div{background-color:var(--brand)!important}
+[data-testid="stMain"] [data-testid="stVerticalBlock"][data-border="true"]{background:white}
+.term.other{background:#fce7ed;color:#982943}
+[data-testid="stSidebar"] .brand{transform:translate(5px,-8px)}

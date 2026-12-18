@@ -1,0 +1,38 @@
+{
+  "reviewsexternal": {
+    "n": 2000,
+    "unknown": 0,
+    "accuracy": 0.688,
+    "macro": 0.5883659094468707,
+    "neutral_n": 464,
+    "neutral_hits": 145,
+    "mae_rounded": 0.7190350000000001
+  },
+  "reviewsoriginal": {
+    "n": 8939,
+    "unknown": 0,
+    "accuracy": 0.7297236827385614,
+    "macro": 0.6011204300398845,
+    "neutral_n": 1744,
+    "neutral_hits": 627,
+    "mae_rounded": 0.685641570645486
+  },
+  "neutralexternal": {
+    "n": 2000,
+    "unknown": 0,
+    "accuracy": 0.687,
+    "macro": 0.6005109184141976,
+    "neutral_n": 464,
+    "neutral_hits": 181,
+    "mae_rounded": 0.7190350000000001
+  },
+  "neutraloriginal": {
+    "n": 8939,
+    "unknown": 0,
+    "accuracy": 0.729276205392102,
+    "macro": 0.612137728668968,
+    "neutral_n": 1744,
+    "neutral_hits": 760,
+    "mae_rounded": 0.685641570645486
+  }
+}

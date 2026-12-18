@@ -1,0 +1,11 @@
+[theme]
+base="light"
+primaryColor="#08766D"
+backgroundColor="#F4F7FA"
+secondaryBackgroundColor="#FFFFFF"
+textColor="#172C42"
+[server]
+address="127.0.0.1"
+maxUploadSize=50
+[browser]
+gatherUsageStats=false
