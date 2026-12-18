@@ -170,4 +170,4 @@ Stop the app first. A full rebuild downloads BRAD and ArSarcasm, requires severa
 | [BRAD](https://github.com/elnagara/BRAD-Arabic-Dataset) · [Parquet mirror](https://huggingface.co/datasets/asas-ai/BRAD) | Additional book reviews for training. We used the unbalanced split because it includes three-star reviews. |
 | [ArSarcasm](https://github.com/iabufarha/ArSarcasm) · Ibrahim Abu Farha and Walid Magdy | Annotated Arabic tweets for the separate sarcasm classifier. See the [license](data/raw/ArSarcasm-LICENSE.txt). |
 
-The original reviews belong to their respective authors. The public package excludes the raw review and tweet datasets and the generated review table. The setup scripts keep these files local. Check the source terms before redistributing data or publishing a copy of the project.
+
